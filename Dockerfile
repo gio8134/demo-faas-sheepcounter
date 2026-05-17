@@ -9,6 +9,7 @@ COPY . /app
 
 # Installa dipendenze
 RUN pip install --no-cache-dir flask
+RUN pip install --no-cache-dir kubernetes
 
 # Espone la porta Flask
 EXPOSE 5000
