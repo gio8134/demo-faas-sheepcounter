@@ -12,7 +12,7 @@ RUN pip install --no-cache-dir flask
 RUN pip install --no-cache-dir kubernetes
 
 # Espone la porta Flask
-EXPOSE 5000
+EXPOSE 8080
 
 # Avvia applicazione
 CMD ["python", "app.py"]
